@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "locale": "en_US.UTF-8",
+  "metadata": {
+    "appmode": "python-streamlit",
+    "entrypoint": "app.py"
+  },
+  "python": {
+    "version": "3.13.5",
+    "package_manager": {
+      "name": "pip",
+      "version": "26.2",
+      "package_file": "requirements.txt"
+    }
+  },
+  "files": {
+    "requirements.txt": {
+      "checksum": "1a27597aee45892b9ca3a28343667d61"
+    },
+    ".gitignore": {
+      "checksum": "14642fa1b918114b11a772b754ff2f5e"
+    },
+    "README.md": {
+      "checksum": "97ca42f84183044460eb95aedba1a929"
+    },
+    "app.py": {
+      "checksum": "07f2cbfe571472c70d21663a19f10382"
+    },
+    "ec2_control.py": {
+      "checksum": "65bc092622d885429f826525472ff3d9"
+    }
+  }
+}
